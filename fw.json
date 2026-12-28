@@ -1,9 +1,9 @@
 {
     "x86_64": [
         {
-            "build_date": "1798256207",
-            "sha256sum": "1109befd3136f55c4ac1b14467b6ffc92daa4b5d78ff4680d2d49d756fea219f",
-            "url": "https://github.com/wixxm/wikjxwrt-optimized/releases/download/%F0%9F%8C%BBwikjxwrt-20261226-152613/wikjxwrt-x86-64-generic-ext4-combined-efi.img.gz"
+            "build_date": "1798407493",
+            "sha256sum": "dfc73121792433ca8a06ef2eca42b40acf8d3f3f2fcccabfcc1c3806bfed6096",
+            "url": "https://github.com/wixxm/wikjxwrt-optimized/releases/download/%F0%9F%92%A1wikjxwrt-20261228-093525/wikjxwrt-x86-64-generic-ext4-combined-efi.img.gz"
         }
     ]
 }
